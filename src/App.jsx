@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { Card } from './components/Card';
+import { CollapsibleCard } from './components/CollapsibleCard';
 import { Modal } from './components/Modal';
 import './App.css';
 
@@ -45,7 +46,13 @@ function App() {
         </p>
       </Card>
 
-      {/* Caso 3: Modal Compuesto con children */}
+      {/* Caso 3: Contenido colapsable con children */}
+      <CollapsibleCard title="Contenido Colapsable">
+        <h2>Tarjeta colapsable</h2>
+        <p>Este contenido se puede ocultar o mostrar usando el botón de la cabecera.</p>
+      </CollapsibleCard>
+
+      {/* Caso 4: Modal Compuesto con children */}
       <div style={{ marginTop: '24px' }}>
         <button
           style={{ ...actionBtnStyle, backgroundColor: '#10b981', padding: '10px 18px' }}
@@ -86,6 +93,8 @@ function App() {
           </button>
         </div>
       </Modal>
+
+
     </main>
   );
 }
